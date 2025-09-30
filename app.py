@@ -132,7 +132,6 @@ def main():
         st.subheader("📊 Analysis Results")
         if uploaded_file is None:
             st.info("👆 Upload a chest X-ray image to get analysis results")
-            st.image("assets/example_covid.jpg", caption="Example COVID-19 X-ray", use_column_width=True)
         else:
             if 'predictions' in st.session_state:
                 display_covid_results(st.session_state.predictions)
